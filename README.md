@@ -18,8 +18,6 @@ I like building AI that runs locally, on my own hardware.
 
 [![Tech stack](https://skillicons.dev/icons?i=py,pytorch,fastapi,ts,angular,react,nextjs,java,tauri,postgres,prisma,docker,linux,vscode&perline=7)](https://skillicons.dev)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DarkAvhis&layout=compact&theme=radical)
-
 <!---
 DarkAvhis/DarkAvhis is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
